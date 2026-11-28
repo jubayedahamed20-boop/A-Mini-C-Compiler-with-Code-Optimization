@@ -1,0 +1,7 @@
+program   -> statement*
+statement -> "int" ID ("=" expr)? ";"
+           | ID "=" expr ";"
+           | "print" expr ";"
+expr      -> term (("+" | "-") term)*
+term      -> factor (("*" | "/") factor)*
+factor    -> NUM | ID | "(" expr ")"
